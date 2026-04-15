@@ -1,0 +1,29 @@
+# 운영 체제
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 노드 모듈 (향후 사용)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# 환경 설정
+.env
+.env.local
+
+# 빌드 결과물
+dist/
+build/
+
+# IDE 설정
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# OS 임시 파일
+*.log
+.DS_Store

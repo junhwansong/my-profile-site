@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Song Junhwan - Full-Stack Developer</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts (Pretendard for Korean) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            font-family: 'Pretendard', 'Inter', sans-serif;
+        }
+    </style>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-900 text-slate-100">
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 right-0 bg-slate-900/95 backdrop-blur-md border-b border-slate-800 z-50">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+            <!-- Logo -->
+            <a href="#home" class="text-4xl font-bold bg-gradient-to-r from-indigo-500 to-indigo-400 bg-clip-text text-transparent hover:from-indigo-400 hover:to-indigo-300 transition-all">
+                SJ
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#about" class="nav-link text-slate-300 hover:text-indigo-400 transition-colors">About</a>
+                <a href="#skills" class="nav-link text-slate-300 hover:text-indigo-400 transition-colors">Skills</a>
+                <a href="#projects" class="nav-link text-slate-300 hover:text-indigo-400 transition-colors">Projects</a>
+                <a href="#contact" class="nav-link text-slate-300 hover:text-indigo-400 transition-colors">Contact</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-slate-300 hover:text-indigo-400 transition-colors">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-800/50 border-t border-slate-700">
+            <div class="max-w-6xl mx-auto px-6 py-4 flex flex-col gap-4">
+                <a href="#about" class="nav-link text-slate-300 hover:text-indigo-400 transition-colors">About</a>
+                <a href="#skills" class="nav-link text-slate-300 hover:text-indigo-400 transition-colors">Skills</a>
+                <a href="#projects" class="nav-link text-slate-300 hover:text-indigo-400 transition-colors">Projects</a>
+                <a href="#contact" class="nav-link text-slate-300 hover:text-indigo-400 transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center pt-20 px-6 bg-gradient-to-b from-slate-900 via-slate-800 to-slate-900">
+        <div class="max-w-4xl mx-auto text-center space-y-8 fade-in">
+            <div class="space-y-4">
+                <h1 class="text-5xl md:text-7xl font-bold text-white leading-tight">
+                    Song <span class="bg-gradient-to-r from-indigo-500 to-indigo-400 bg-clip-text text-transparent">Junhwan</span>
+                </h1>
+                <p class="text-2xl md:text-3xl text-indigo-400 font-semibold">Full-Stack Developer</p>
+            </div>
+
+            <p class="text-lg md:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
+                웹 애플리케이션을 만드는 것을 좋아합니다.
+                프론트엔드부터 백엔드까지 모든 것을 다룰 수 있습니다.
+                깔끔하고 효율적인 코드를 작성하려고 노력합니다.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#projects" class="px-8 py-3 bg-indigo-500 hover:bg-indigo-600 text-white font-semibold rounded-lg transition-all transform hover:scale-105">
+                    View Projects
+                </a>
+                <a href="#contact" class="px-8 py-3 border-2 border-indigo-500 text-indigo-400 hover:bg-indigo-500/10 font-semibold rounded-lg transition-all">
+                    Contact Me
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-6 bg-slate-800">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold text-white mb-12 text-center">About Me</h2>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Avatar -->
+                <div class="flex justify-center fade-in">
+                    <div class="w-48 h-48 rounded-full bg-gradient-to-br from-indigo-500 to-indigo-600 flex items-center justify-center">
+                        <svg class="w-24 h-24 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- About Text -->
+                <div class="space-y-6 fade-in">
+                    <p class="text-slate-300 text-lg leading-relaxed">
+                        저는 풀스택 웹 개발자로, 사용자 경험과 코드 품질을 모두 중시합니다.
+                        다양한 프로젝트를 통해 프론트엔드와 백엔드 기술을 습득했습니다.
+                        새로운 기술을 배우고 문제를 해결하는 것을 즐깁니다.
+                    </p>
+                    <p class="text-slate-300 text-lg leading-relaxed">
+                        현재는 모던 웹 기술을 활용하여 확장 가능하고 유지보수하기 쉬운 애플리케이션을 만드는 데 관심이 있습니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-6 bg-slate-800">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold text-white mb-12 text-center">Skills & Tech Stack</h2>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 fade-in">
+                <!-- Skill Badge Template -->
+                <div class="skill-badge bg-slate-700/50 hover:bg-indigo-600/20 border border-slate-600 hover:border-indigo-500 rounded-lg p-4 text-center transition-all group">
+                    <div class="text-2xl mb-2 group-hover:scale-110 transition-transform">🌐</div>
+                    <p class="text-sm font-semibold text-slate-300">HTML</p>
+                </div>
+
+                <div class="skill-badge bg-slate-700/50 hover:bg-indigo-600/20 border border-slate-600 hover:border-indigo-500 rounded-lg p-4 text-center transition-all group">
+                    <div class="text-2xl mb-2 group-hover:scale-110 transition-transform">🎨</div>
+                    <p class="text-sm font-semibold text-slate-300">CSS</p>
+                </div>
+
+                <div class="skill-badge bg-slate-700/50 hover:bg-indigo-600/20 border border-slate-600 hover:border-indigo-500 rounded-lg p-4 text-center transition-all group">
+                    <div class="text-2xl mb-2 group-hover:scale-110 transition-transform">⚡</div>
+                    <p class="text-sm font-semibold text-slate-300">JavaScript</p>
+                </div>
+
+                <div class="skill-badge bg-slate-700/50 hover:bg-indigo-600/20 border border-slate-600 hover:border-indigo-500 rounded-lg p-4 text-center transition-all group">
+                    <div class="text-2xl mb-2 group-hover:scale-110 transition-transform">⚛️</div>
+                    <p class="text-sm font-semibold text-slate-300">React</p>
+                </div>
+
+                <div class="skill-badge bg-slate-700/50 hover:bg-indigo-600/20 border border-slate-600 hover:border-indigo-500 rounded-lg p-4 text-center transition-all group">
+                    <div class="text-2xl mb-2 group-hover:scale-110 transition-transform">🟢</div>
+                    <p class="text-sm font-semibold text-slate-300">Node.js</p>
+                </div>
+
+                <div class="skill-badge bg-slate-700/50 hover:bg-indigo-600/20 border border-slate-600 hover:border-indigo-500 rounded-lg p-4 text-center transition-all group">
+                    <div class="text-2xl mb-2 group-hover:scale-110 transition-transform">🍃</div>
+                    <p class="text-sm font-semibold text-slate-300">MongoDB</p>
+                </div>
+
+                <div class="skill-badge bg-slate-700/50 hover:bg-indigo-600/20 border border-slate-600 hover:border-indigo-500 rounded-lg p-4 text-center transition-all group">
+                    <div class="text-2xl mb-2 group-hover:scale-110 transition-transform">🐘</div>
+                    <p class="text-sm font-semibold text-slate-300">PostgreSQL</p>
+                </div>
+
+                <div class="skill-badge bg-slate-700/50 hover:bg-indigo-600/20 border border-slate-600 hover:border-indigo-500 rounded-lg p-4 text-center transition-all group">
+                    <div class="text-2xl mb-2 group-hover:scale-110 transition-transform">🎯</div>
+                    <p class="text-sm font-semibold text-slate-300">Git</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-6 bg-slate-900">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-4xl font-bold text-white mb-12 text-center">Featured Projects</h2>
+
+            <div class="grid md:grid-cols-3 gap-6 fade-in">
+                <!-- Project Card 1 -->
+                <div class="project-card bg-slate-800 border border-slate-700 rounded-lg overflow-hidden hover:border-indigo-500 transition-all hover:shadow-2xl hover:shadow-indigo-500/20 group">
+                    <div class="h-40 bg-gradient-to-br from-indigo-600 to-indigo-800 flex items-center justify-center">
+                        <svg class="w-16 h-16 text-indigo-200 opacity-50" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11zm3.5 6.5c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5z"></path>
+                        </svg>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <h3 class="text-xl font-bold text-white group-hover:text-indigo-400 transition-colors">Project One</h3>
+                        <p class="text-slate-400 text-sm">프로젝트에 대한 간단한 설명을 작성하세요. 어떤 기술을 사용했고 무엇을 만들었는지 설명하는 것이 좋습니다.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-xs bg-indigo-500/20 text-indigo-300 px-3 py-1 rounded-full">React</span>
+                            <span class="text-xs bg-indigo-500/20 text-indigo-300 px-3 py-1 rounded-full">Node.js</span>
+                            <span class="text-xs bg-indigo-500/20 text-indigo-300 px-3 py-1 rounded-full">MongoDB</span>
+                        </div>
+                        <div class="flex gap-3 pt-4">
+                            <a href="#" class="flex items-center gap-2 text-indigo-400 hover:text-indigo-300 text-sm font-semibold transition-colors">
+                                <span>GitHub</span>
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-4.466 19.59c-.405.078-.534-.171-.534-.384v-2.195c0-.747-.262-1.233-.55-1.481 1.782-.2 3.659-.875 3.659-3.947 0-.874-.312-1.588-.823-2.147.082-.202.356-1.016-.079-2.117 0 0-.671-.215-2.198.815-.64-.178-1.323-.266-2.002-.269-.679.003-1.362.091-2.002.269-1.528-1.03-2.197-.815-2.197-.815-.437 1.101-.163 1.915-.081 2.117-.512.559-.824 1.273-.824 2.147 0 3.064 1.867 3.751 3.645 3.954-.229.2-.436.552-.508 1.07-.457.204-1.614.557-2.328-.666 0 0-.423-.768-1.227-.825 0 0-.78-.01-.055.487 0 0 .525.246.889 1.17 0 0 .463 1.428 2.688.944v1.489c0 .211-.129.459-.528.385-3.18-1.057-5.472-4.056-5.472-7.589 0-4.419 3.582-8 8-8s8 3.581 8 8c0 3.533-2.292 6.531-5.466 7.59z"></path>
+                                </svg>
+                            </a>
+                            <a href="#" class="flex items-center gap-2 text-indigo-400 hover:text-indigo-300 text-sm font-semibold transition-colors">
+                                <span>Live Demo</span>
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4m-4-4l6 6m0 0l-6-6m6 6V5"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="project-card bg-slate-800 border border-slate-700 rounded-lg overflow-hidden hover:border-indigo-500 transition-all hover:shadow-2xl hover:shadow-indigo-500/20 group">
+                    <div class="h-40 bg-gradient-to-br from-indigo-600 to-indigo-800 flex items-center justify-center">
+                        <svg class="w-16 h-16 text-indigo-200 opacity-50" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11zm3.5 6.5c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5z"></path>
+                        </svg>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <h3 class="text-xl font-bold text-white group-hover:text-indigo-400 transition-colors">Project Two</h3>
+                        <p class="text-slate-400 text-sm">프로젝트에 대한 간단한 설명을 작성하세요. 어떤 기술을 사용했고 무엇을 만들었는지 설명하는 것이 좋습니다.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-xs bg-indigo-500/20 text-indigo-300 px-3 py-1 rounded-full">Vue.js</span>
+                            <span class="text-xs bg-indigo-500/20 text-indigo-300 px-3 py-1 rounded-full">Django</span>
+                            <span class="text-xs bg-indigo-500/20 text-indigo-300 px-3 py-1 rounded-full">PostgreSQL</span>
+                        </div>
+                        <div class="flex gap-3 pt-4">
+                            <a href="#" class="flex items-center gap-2 text-indigo-400 hover:text-indigo-300 text-sm font-semibold transition-colors">
+                                <span>GitHub</span>
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-4.466 19.59c-.405.078-.534-.171-.534-.384v-2.195c0-.747-.262-1.233-.55-1.481 1.782-.2 3.659-.875 3.659-3.947 0-.874-.312-1.588-.823-2.147.082-.202.356-1.016-.079-2.117 0 0-.671-.215-2.198.815-.64-.178-1.323-.266-2.002-.269-.679.003-1.362.091-2.002.269-1.528-1.03-2.197-.815-2.197-.815-.437 1.101-.163 1.915-.081 2.117-.512.559-.824 1.273-.824 2.147 0 3.064 1.867 3.751 3.645 3.954-.229.2-.436.552-.508 1.07-.457.204-1.614.557-2.328-.666 0 0-.423-.768-1.227-.825 0 0-.78-.01-.055.487 0 0 .525.246.889 1.17 0 0 .463 1.428 2.688.944v1.489c0 .211-.129.459-.528.385-3.18-1.057-5.472-4.056-5.472-7.589 0-4.419 3.582-8 8-8s8 3.581 8 8c0 3.533-2.292 6.531-5.466 7.59z"></path>
+                                </svg>
+                            </a>
+                            <a href="#" class="flex items-center gap-2 text-indigo-400 hover:text-indigo-300 text-sm font-semibold transition-colors">
+                                <span>Live Demo</span>
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4m-4-4l6 6m0 0l-6-6m6 6V5"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="project-card bg-slate-800 border border-slate-700 rounded-lg overflow-hidden hover:border-indigo-500 transition-all hover:shadow-2xl hover:shadow-indigo-500/20 group">
+                    <div class="h-40 bg-gradient-to-br from-indigo-600 to-indigo-800 flex items-center justify-center">
+                        <svg class="w-16 h-16 text-indigo-200 opacity-50" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11zm3.5 6.5c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5z"></path>
+                        </svg>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <h3 class="text-xl font-bold text-white group-hover:text-indigo-400 transition-colors">Project Three</h3>
+                        <p class="text-slate-400 text-sm">프로젝트에 대한 간단한 설명을 작성하세요. 어떤 기술을 사용했고 무엇을 만들었는지 설명하는 것이 좋습니다.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-xs bg-indigo-500/20 text-indigo-300 px-3 py-1 rounded-full">Next.js</span>
+                            <span class="text-xs bg-indigo-500/20 text-indigo-300 px-3 py-1 rounded-full">Firebase</span>
+                            <span class="text-xs bg-indigo-500/20 text-indigo-300 px-3 py-1 rounded-full">Tailwind</span>
+                        </div>
+                        <div class="flex gap-3 pt-4">
+                            <a href="#" class="flex items-center gap-2 text-indigo-400 hover:text-indigo-300 text-sm font-semibold transition-colors">
+                                <span>GitHub</span>
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-4.466 19.59c-.405.078-.534-.171-.534-.384v-2.195c0-.747-.262-1.233-.55-1.481 1.782-.2 3.659-.875 3.659-3.947 0-.874-.312-1.588-.823-2.147.082-.202.356-1.016-.079-2.117 0 0-.671-.215-2.198.815-.64-.178-1.323-.266-2.002-.269-.679.003-1.362.091-2.002.269-1.528-1.03-2.197-.815-2.197-.815-.437 1.101-.163 1.915-.081 2.117-.512.559-.824 1.273-.824 2.147 0 3.064 1.867 3.751 3.645 3.954-.229.2-.436.552-.508 1.07-.457.204-1.614.557-2.328-.666 0 0-.423-.768-1.227-.825 0 0-.78-.01-.055.487 0 0 .525.246.889 1.17 0 0 .463 1.428 2.688.944v1.489c0 .211-.129.459-.528.385-3.18-1.057-5.472-4.056-5.472-7.589 0-4.419 3.582-8 8-8s8 3.581 8 8c0 3.533-2.292 6.531-5.466 7.59z"></path>
+                                </svg>
+                            </a>
+                            <a href="#" class="flex items-center gap-2 text-indigo-400 hover:text-indigo-300 text-sm font-semibold transition-colors">
+                                <span>Live Demo</span>
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4m-4-4l6 6m0 0l-6-6m6 6V5"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-6 bg-slate-800">
+        <div class="max-w-2xl mx-auto text-center space-y-12">
+            <div class="fade-in">
+                <h2 class="text-4xl font-bold text-white mb-4">Get in Touch</h2>
+                <p class="text-slate-400 text-lg">궁금한 점이 있으신가요? 언제든지 연락 주세요!</p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-12 justify-center items-center fade-in">
+                <!-- Email -->
+                <a href="mailto:psjhsi12@gmail.com" class="flex items-center gap-3 px-6 py-3 bg-indigo-500 hover:bg-indigo-600 text-white font-semibold rounded-lg transition-all transform hover:scale-105">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"></path>
+                    </svg>
+                    <span>Email</span>
+                </a>
+
+                <!-- GitHub -->
+                <a href="https://github.com" target="_blank" class="flex items-center gap-3 px-6 py-3 border-2 border-indigo-500 text-indigo-400 hover:bg-indigo-500/10 font-semibold rounded-lg transition-all">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v 3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path>
+                    </svg>
+                    <span>GitHub</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 px-6 bg-slate-900 border-t border-slate-800">
+        <div class="max-w-4xl mx-auto text-center">
+            <p class="text-slate-500 text-sm">
+                &copy; 2026 Song Junhwan. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
